@@ -1,0 +1,10 @@
+[server]
+maxUploadSize = 5
+[browser]
+gatherUsageStats = false
+[theme]
+base = "light"
+primaryColor = "#0B6B45"
+backgroundColor = "#F8FCFA"
+secondaryBackgroundColor = "#E5F4EC"
+textColor = "#10281F"
