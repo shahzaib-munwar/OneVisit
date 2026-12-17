@@ -1,0 +1,23 @@
+{
+  "name": "Driving licence renewal",
+  "icon": "\ud83d\ude97",
+  "source": "Your provincial traffic police or licensing authority",
+  "checked": null,
+  "docs": [
+    "CNIC",
+    "Old driving licence"
+  ],
+  "expiry_needed": [
+    "CNIC"
+  ],
+  "questions": {
+    "Does your licence office ask for a medical certificate?": [
+      "Medical certificate"
+    ]
+  },
+  "steps": [
+    "Confirm the current fee",
+    "Pay the fee",
+    "Visit the licensing office"
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "name": "Passport renewal",
+  "icon": "\ud83d\udec2",
+  "source": "https://dgip.gov.pk",
+  "checked": null,
+  "docs": [
+    "CNIC",
+    "Old passport"
+  ],
+  "expiry_needed": [
+    "CNIC"
+  ],
+  "questions": {
+    "Has your passport been lost?": [
+      "Police report"
+    ],
+    "Are you a government employee?": [
+      "No objection certificate"
+    ]
+  },
+  "steps": [
+    "Confirm the current fee",
+    "Pay the fee",
+    "Visit a passport office",
+    "Give photo and fingerprints",
+    "Keep the token for collection"
+  ]
+}

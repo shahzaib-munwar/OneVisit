@@ -1,0 +1,25 @@
+{
+  "name": "CNIC renewal",
+  "icon": "\ud83e\udeaa",
+  "source": "https://www.nadra.gov.pk",
+  "checked": null,
+  "docs": [
+    "Old CNIC"
+  ],
+  "expiry_needed": [],
+  "questions": {
+    "Has your CNIC been lost?": [
+      "Police report"
+    ],
+    "Has your marital status changed?": [
+      "Marriage certificate"
+    ]
+  },
+  "steps": [
+    "Confirm the current fee",
+    "Visit a NADRA centre",
+    "Give photo and fingerprints",
+    "Review your details",
+    "Keep the token"
+  ]
+}
